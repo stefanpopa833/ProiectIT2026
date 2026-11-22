@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.signin-container{
+    height: 500px;
+    width: 400px;
+    background-color: blue;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: column;
+}
+.title-wrapper
+{
+    color: white;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.inputs-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 2px solid red;
+    height: 50%;
+
+}
+
+.button-wrapper{
+    display: flex;
+    margin-top: 16px;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+button
+{
+    width: 55%;
+    height: 44%;
+    border: none;
+    border-radius: 10px;
+    background-color: #322E33;
+    color: white;
+    color: white;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.forgot-password{
+    font-size: 13px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.no-account-text
+{
+    font-size: 12px;
+     margin: 0;
+    opacity: 0.9;
+}
+
+.singup-link
+{
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.signin-btn {
+  margin-top: 6px;
+  cursor: pointer;
+}

@@ -2,6 +2,8 @@ import "./SignUp.css"
 import InputObraznic from "./input/input.jsx"
 import nameImage from "../../assets/fullnameicon.png"
 import phoneImage from "../../assets/phone.png"
+import lockImage from "../../assets/lock.png"
+import mailImage from "../../assets/mail.png"
 
 export default function SingUpPage()
 {
@@ -14,6 +16,9 @@ export default function SingUpPage()
         <div class="inputs-wrapper">
             <InputObraznic text={'full name'} image={nameImage}/>
             <InputObraznic text={'phone number'} image={phoneImage}/>
+            <InputObraznic text={'E-mail'} image={mailImage}/>
+            <InputObraznic text={'password'} image={lockImage}/>
+            <InputObraznic text={'confirm password'} image={lockImage}/>
         </div>
 
         <div class="button-wrapper">
