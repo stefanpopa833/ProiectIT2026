@@ -1,0 +1,12 @@
+.home-container
+{
+    width: 100%;
+    font-family: Montserrat,sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+.top-row
+{
+    display: flex;
+    
+}
