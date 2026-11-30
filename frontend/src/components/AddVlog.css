@@ -1,0 +1,28 @@
+.vlogs-page 
+{
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.vlogs-grid 
+{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.simple-form
+ {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 360px;
+  margin: 16px 0;
+}
+
+.simple-form input 
+{
+  padding: 8px;
+}

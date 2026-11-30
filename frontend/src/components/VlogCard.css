@@ -1,0 +1,33 @@
+.Vlog
+{
+    border: "1px solid #cbd5e1",
+    borderRadius: "12px",
+    padding: "12px",
+    cursor: "pointer",
+    backgroundColor: "#fff",
+}
+
+.VlogAspect
+{
+    width: "100%";
+    borderRadius: "8px";
+    objectFit: "cover";
+}
+
+.VlogTitle
+{
+    margin: "10px 0 4px";
+}
+
+.Author
+{
+    margin: "0 0 8px";
+    fontsize: "14px";
+    color: "#475569";
+}
+
+.VlogDescription
+{
+    margin: 0;
+    fontsize: "14px";
+}

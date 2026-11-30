@@ -3,7 +3,7 @@ export default function Navbar( {setPage} )
 {
     return(
         <nav className="navbar">
-            <div className="navbar-logo" onclick={() => setPage("home")}>
+            <div className="navbar-logo" onClick={() => setPage("home")}>
                 It vlogs
             </div>
 

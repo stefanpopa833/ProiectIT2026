@@ -1,29 +1,31 @@
 import "./HomePage.css"
+import testos from "../assets/testos.png"
+import telefon from "../assets/telefon.png"
+import logo from "../assets/logo (1).svg"
+import iconite from "../assets/iconite.png"
+
 export default function Home()
 {
-    if(!isloggedIn)
-    {
-        return(
-            <div className="home-guest">
-                <div className="top-wrapper">
-                    <div className="logo-big">IT Vlogs</div>
-                </div>
-
-                <div className="blue-banner">
-                    <P>Bine ai venit pe platforma de vloguri a departamentului IT</P>
-                </div>
-
-                <div className="buttom-wrapper">
-                    <button type="button" onClick={() => setPage("signup")}>
-                        Register
-                    </button>
-                </div>
-            </div>
-            );
-    }
     return(
-        <div className="home-container">
-            <h2>Pagina principala (logat)</h2>
+        <div className="pagina">
+        <section className="rand-imagini">
+            <img src={testos} alt="Testoasa" />
+            <img src={logo} alt="IT Vlogs" />
+            <img src={telefon} alt="Trepied" />
+        </section>
+
+        <div className="banda-mesaj">
+            Bine ai venit la platforma de vloguri a departamentului de IT!
+        </div>
+
+        <section className="rand-imagini">
+            <img src={telefon} alt="Trepied" />
+            <img src={testos} alt="Testoasa" />
+        </section>
+
+        <footer className="subsol">
+            <img src={iconite} alt="Iconite" />
+        </footer>
         </div>
     );
 }
