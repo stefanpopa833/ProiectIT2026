@@ -3,8 +3,13 @@ import InputObraznic from "../sign up/input/input.jsx";
 import lockImage from "../../assets/lock.png";
 import mailImage from "../../assets/mail.png";
 
-export default function SignInPage()
+export default function SignInPage({ setPage, setIsLoggedIn })
 {
+    function handleSignIn()
+    {
+        setIsLoggedIn(true);
+        setPage("vlogs");
+    }
     return(
         <div className="signin-container">
             <div className="title-wrapper">
@@ -24,12 +29,19 @@ export default function SignInPage()
 
                 <p className="no-account-text">
                     No account?{" "}
-                    <span className="signup-link">
+                    <span 
+                    className="signup-link" 
+                    onClick={() => setPage("signup")}
+                    >
                         press here to sign up
                     </span>
                 </p>
 
-                <button type="submit" className="signin-btn">
+                <button 
+                type="button" 
+                className="signin-btn"
+                onClick={handleSignIn}
+                >
                     Sign In
                 </button>
             </div>

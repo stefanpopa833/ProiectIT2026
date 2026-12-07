@@ -1,65 +1,66 @@
 import { useState } from "react";
-import { mockVlogs } from "../data/vlogs";
-import { VlogCard } from "./VlogCard";
-import "./AddVlog.css"
+import "./AddVlog.css";
 
-export function AddVlog({isLoggedIn})
-{
-    const [vlogs, setVlogs] = useState(mockVlogs);
-  const [showForm, setShowForm] = useState(false);
+export function AddVlog({ isLoggedIn, onAddVlog }) {
+  const [open, setOpen] = useState(false);
   const [title, setTitle] = useState("");
   const [author, setAuthor] = useState("");
-  function handleAdd(e) {
+  const [image, setImage] = useState("");
+
+  if (!isLoggedIn) return null;
+
+  function handleSubmit(e) {
     e.preventDefault();
     if (!title || !author) return;
 
-    const vlogNou = {
+    onAddVlog({
       id: Date.now(),
-      title: title,
-      author: author,
+      title,
+      author,
       description: "Vlog adăugat de mine.",
-      thumbnail: "https://placehold.co/400x225/1e40af/ffffff?text=Vlog+Nou",
-    };
+      thumbnail: image.trim()
+        ? image.trim()
+        : "https://placehold.co/400x225/1e40af/ffffff?text=Vlog+Nou",
+    });
 
-    setVlogs([vlogNou, ...vlogs]);
     setTitle("");
     setAuthor("");
-    setShowForm(false);
+    setImage("");
+    setOpen(false);
   }
 
   return (
-    <div className="vlogs-page">
-      <h2>Vloguri</h2>
+    <div>
+      <button type="button" onClick={() => setOpen(!open)}>
+        {open ? "Închide" : "Adaugă vlog"}
+      </button>
 
-      {isLoggedIn && (
-        <button type="button" onClick={() => setShowForm(!showForm)}>
-          {showForm ? "Închide" : "Adaugă vlog"}
-        </button>
-      )}
-
-      {showForm && (
-        <form className="simple-form" onSubmit={handleAdd}>
+      {open && (
+        <form className="simple-form" onSubmit={handleSubmit}>
           <input
             type="text"
             placeholder="Titlu vlog"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
           />
+
           <input
             type="text"
             placeholder="Nume autor"
             value={author}
             onChange={(e) => setAuthor(e.target.value)}
           />
+
+          <input
+            type="text"
+            placeholder="Link Imagine"
+            value={image}
+            onChange={(e) => setImage(e.target.value)}
+          />
+
           <button type="submit">Salvează</button>
         </form>
       )}
-
-      <div className="vlogs-grid">
-        {vlogs.map((vlog) => (
-          <VlogCard key={vlog.id} vlog={vlog} />
-        ))}
-      </div>
     </div>
   );
 }

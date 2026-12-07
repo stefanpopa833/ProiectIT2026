@@ -4,48 +4,33 @@ import { VlogCard } from "../components/VlogCard";
 import { AddVlog } from "../components/AddVlog";
 import "./VlogsPage.css";
 
-export function VlogsPage({ isLoggedIn, onAddVlogClick }) {
-  const [selectedVlog, setSelectedVlog] = useState(null);
+export function VlogsPage({ isLoggedIn }) {
+  const [vlogs, setVlogs] = useState(mockVlogs);
+
+function handleDeleteVlog(id) {
+  setVlogs(vlogs.filter((vlog) => vlog.id !== id));
+}
 
   return (
     <div className="vlogs-page">
-      <div className="vlogs-header">
-        <h2>Vloguri</h2>
+      <h2>Vloguri</h2>
 
-        {isLoggedIn && (
-          <button
-            type="button"
-            className="add-vlog-btn"
-            onClick={onAddVlogClick}
-          >
-            + Adaugă vlog
-          </button>
-        )}
-      </div>
+      <AddVlog
+        isLoggedIn={isLoggedIn}
+        onAddVlog={(vlogNou) => setVlogs([vlogNou, ...vlogs])}
+      />
 
       <div className="vlogs-grid">
-        {mockVlogs.map((vlog) => (
-          <VlogCard
-            key={vlog.id}
-            vlog={vlog}
-            onSelect={(item) => setSelectedVlog(item)}
+        {vlogs.map((vlog) => 
+        (
+          <VlogCard 
+          key={vlog.id} 
+          vlog={vlog}
+          isLoggedIn={isLoggedIn}
+            onDeleteVlog={handleDeleteVlog}
           />
         ))}
       </div>
-
-      {selectedVlog && (
-        <div className="selected-vlog-box">
-          <h3>Ai ales: {selectedVlog.title}</h3>
-          <p>{selectedVlog.description}</p>
-          <button
-            type="button"
-            className="close-vlog-btn"
-            onClick={() => setSelectedVlog(null)}
-          >
-            Închide
-          </button>
-        </div>
-      )}
     </div>
   );
 }

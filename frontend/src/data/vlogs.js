@@ -1,25 +1,25 @@
 export const mockVlogs=[
     {
         id: 1,
-        title:"Cum mi am facut setup ul de birou",
+        title:"Curse extreme",
         author:"Andrei",
-        description: "Arăt ce monitor, tastatură și lumini folosesc zilnic la codat.",
-        thumbnail: "https://placehold.co/400x225/1e40af/ffffff?text=Vlog+1",
+        description: "Intra doar cei mai buni si ies doar cei puternici si curajosi",
+        thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6wVqISBdZOMT3dRi21-ILoUg7S6nwDgFqTiSURMag8nGlcZm52wGzuAY&s=10",
     },
 
     {
     id: 2,
-    title: "O zi din viața unui student la IT",
-    author: "Mara",
-    description: "Cursuri, cafea, proiecte și puțin timp liber seara.",
-    thumbnail: "https://placehold.co/400x225/2563eb/ffffff?text=Vlog+2",
+    title: "O zi din unui vlogger",
+    author: "Cristi Popescu",
+    description: "De la o simpla idee la un intreg lifestyle",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTctluJFVh66zI0abP7hyNuNRVNTY5sZbyRM5oqJuir2j7AAc81JBryTOSI&s=10",
   },
 
   {
     id: 3,
-    title: "Greșeli de început în React",
+    title: "Tati face pe nebunu",
     author: "Vlad",
-    description: "Lucruri care m-au încurcat la început și cum le evit acum.",
-    thumbnail: "https://placehold.co/400x225/1d4ed8/ffffff?text=Vlog+3",
+    description: "Cum sa fii mai chill in viata",
+    thumbnail: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS12VdChc4UiJhnPaAJjUyQi8JtzndCAvSD6clwN7mnBA&s",
   },
 ];

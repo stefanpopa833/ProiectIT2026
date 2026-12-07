@@ -1,33 +1,49 @@
-.Vlog
-{
-    border: "1px solid #cbd5e1",
-    borderRadius: "12px",
-    padding: "12px",
-    cursor: "pointer",
-    backgroundColor: "#fff",
+.Vlog {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  background-color: #ffffff;
 }
 
-.VlogAspect
-{
-    width: "100%";
-    borderRadius: "8px";
-    objectFit: "cover";
+.VlogAspect {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
 }
 
-.VlogTitle
-{
-    margin: "10px 0 4px";
+.VlogTitle {
+  margin: 10px 0 4px;
+  font-size: 18px;
 }
 
-.Author
-{
-    margin: "0 0 8px";
-    fontsize: "14px";
-    color: "#475569";
+.Author {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #475569;
 }
 
-.VlogDescription
-{
-    margin: 0;
-    fontsize: "14px";
+.VlogDescription {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.delete-btn {
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #dc2626;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
 }
